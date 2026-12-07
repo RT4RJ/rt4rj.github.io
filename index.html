@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>RT4RJ — Regulatory Technology for Rights &amp; Justice · JURIX 2026</title>
-<meta name="description" content="RT4RJ: a proposed one-day JURIX 2026 workshop on regulatory technology for fundamental rights and procedural justice.">
+<meta name="description" content="RT4RJ: a one-day workshop co-located with JURIX 2026 on regulatory technology for fundamental rights and procedural justice.">
 <meta name="color-scheme" content="light">
 <style>
   *,*::before,*::after { box-sizing: border-box; }
@@ -406,6 +406,34 @@
   .note { margin-top: 1.8rem; font-family: var(--mono); font-size: var(--step--1); letter-spacing: 0.02em; color: var(--ink-faint); }
   .note::before { content: "// "; color: var(--gold); }
 
+
+  /* ---------- PROGRAMME ---------- */
+  .sched { list-style: none; margin: 0; padding: 0; }
+  .sched li {
+    display: grid; grid-template-columns: 9.5rem minmax(0, 1fr);
+    gap: 0.4rem 1.4rem; padding: 1.15rem 0;
+    border-top: 1px solid var(--line);
+  }
+  .sched li:first-child { border-top: none; padding-top: 0; }
+  .sched .time {
+    font-family: var(--mono); font-size: var(--step--1);
+    letter-spacing: 0.02em; color: var(--ink); padding-top: 0.2rem;
+    font-variant-numeric: tabular-nums;
+  }
+  .sched .pno {
+    display: block; margin-bottom: 0.25rem;
+    font-family: var(--mono); font-size: 0.7rem; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--gold);
+  }
+  .sched .t strong { display: block; color: var(--ink); font-weight: 600; line-height: 1.4; }
+  .sched .t span.who { display: block; margin-top: 0.25rem; color: var(--ink-soft); font-size: 0.95rem; }
+  .sched li.pause { background: var(--surface-2); padding-inline: 1rem; border-top: none; margin-block: 0.4rem; }
+  .sched li.pause .t strong { font-weight: 500; color: var(--ink-soft); }
+  @media (max-width: 620px) {
+    .sched li { grid-template-columns: 1fr; }
+    .sched .time { padding-top: 0; }
+  }
+
   /* ---------- CTA ---------- */
   .cta { border-bottom: none; text-align: center; }
   .cta .eyebrow { display: block; margin-bottom: 0.9rem; }
@@ -449,9 +477,9 @@
       <a href="#about">Motivation</a>
       <a href="#areas">Topics</a>
       <a href="#format">Format</a>
+      <a href="#programme">Programme</a>
       <a href="#organizers">Organizers</a>
     </div>
-    <a class="nav-cta" href="https://easychair.org/conferences/?conf=rt4rj" target="_blank" rel="noopener">Submit your Paper</a>
   </div>
 </nav>
 
@@ -477,7 +505,6 @@
     </div>
     <div class="hero-visual">
       <div class="figure-kicker">JURIX&nbsp;2026</div>
-      <div class="paper-kicker">Call for Papers</div>
       <div class="justice-symbol" aria-hidden="true">
         <svg viewBox="0 0 220 220">
           <circle class="halo" cx="110" cy="110" r="94"></circle>
@@ -654,11 +681,10 @@
         <ul class="flow">
           <li><span class="k">01</span><span class="t"><strong>Invited talk</strong><span>Framing the regulatory-technology landscape.</span></span></li>
           <li><span class="k">02</span><span class="t"><strong>Paper sessions</strong><span>Short papers, 15&ndash;20 min each, organized around the six areas.</span></span></li>
-          <li><span class="k">03</span><span class="t"><strong>Closing discussion</strong><span>Identifying follow-up collaboration opportunities.</span></span></li>
         </ul>
         <div>
           <ul class="facts">
-            <li><span class="lbl">Submission deadline</span><span class="v"><time datetime="2026-11-08T23:59-12:00"><s>8 November 2026, 23:59 AoE</s><br>13 November 2026, 23:59 AoE (Extended)</time></span></li>
+            <li><span class="lbl">Submission deadline (passed)</span><span class="v"><time datetime="2026-11-08T23:59-12:00"><s>8 November 2026, 23:59 AoE</s><br>13 November 2026, 23:59 AoE (Extended)</time></span></li>
             <li><span class="lbl">Acceptance notifications</span><span class="v"><time datetime="2026-11-20">20 November 2026</time></span></li>
             <li><span class="lbl">Short papers</span><span class="v">max 5 pages</span></li>
             <li><span class="lbl">Extended abstracts / demos</span><span class="v">max 2 pages</span></li>
@@ -672,10 +698,40 @@
     </div>
   </section>
 
+  <section id="programme">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">&sect;&nbsp;04 &nbsp;Programme</span>
+        <h2>Tuesday 8 December 2026, Toulouse.</h2>
+      </div>
+      <ul class="facts" style="max-width:42rem;margin-bottom:2.6rem;">
+        <li><span class="lbl">Venue</span><span class="v">Manufacture des Tabacs<br>21 all&eacute;e de Brienne, 31000 Toulouse</span></li>
+        <li><span class="lbl">Room</span><span class="v">MB406</span></li>
+        <li><span class="lbl">Sessions</span><span class="v">JURIX Sessions 1 &amp; 2</span></li>
+        <li><span class="lbl">JURIX registration</span><span class="v">opens 8:30</span></li>
+      </ul>
+      <ul class="sched">
+          <li><span class="time">9:00–9:10</span><span class="t"><strong>Welcome and Introduction</strong><span class="who">Sheyla Leyva-Sánchez, Meem Arafat Manab</span></span></li>
+          <li><span class="time">9:10–9:30</span><span class="t"><strong>Keynote Speech</strong><span class="who">Beatriz Esteves</span></span></li>
+          <li><span class="time">9:30–9:50</span><span class="t"><span class="pno">Paper 5</span><strong>The Intersectional Sandboxing Framework (ISF): Operationalizing Intersectional Non-Discrimination in AI Regulatory Sandboxes</strong><span class="who">Giulia Sudano, Imane Hmiddou and Antonino Rotolo</span></span></li>
+          <li><span class="time">9:50–10:10</span><span class="t"><span class="pno">Paper 10</span><strong>From Legal Requirements to Executable Constraints: Semantic Modelling for Automated Compliance Assessment</strong><span class="who">Beyza Yaman, Ruhi Anand Finn and Harshvardhan J. Pandit</span></span></li>
+          <li><span class="time">10:10–10:30</span><span class="t"><span class="pno">Paper 17</span><strong>Data Subject Oversight of Policy-Based Data Sharing</strong><span class="who">Marlin Kisia and Beatriz Esteves</span></span></li>
+          <li class="pause"><span class="time">10:30–11:00</span><span class="t"><strong>Coffee break</strong></span></li>
+          <li><span class="time">11:00–11:20</span><span class="t"><span class="pno">Paper 8</span><strong>Access Decisions as Signed Agreements: Machine-Readable Data-Sharing Conditions with ODRL, Nanopublications and Encryption</strong><span class="who">Anne Fouilloux, Esteban González, Raul Palma and Barbara Magagna</span></span></li>
+          <li><span class="time">11:20–11:40</span><span class="t"><span class="pno">Paper 6</span><strong>From Consent Governance to Privacy-Preserving Data Sharing: An Integrated Framework for Rights-Based Regulatory Technology</strong><span class="who">Aman Giri, Shilpa Oswal and Padmaja Joshi</span></span></li>
+          <li><span class="time">11:40–12:00</span><span class="t"><span class="pno">Paper 3</span><strong>Who Gets Notified? Notice Duties for One-to-Many Biometric Identification under the EU AI Act</strong><span class="who">Pawel Urzenitzok</span></span></li>
+          <li><span class="time">12:00–12:20</span><span class="t"><span class="pno">Paper 9</span><strong>Clear Rules, Shaky Data: Survey Error, Data Updates, and the Right to Challenge an Environmental Justice Designation</strong><span class="who">David Chang</span></span></li>
+          <li><span class="time">12:20–12:40</span><span class="t"><span class="pno">Paper 11</span><strong>Evaluating Reasoning, Grounding, and Stability in LLM-Based GDPR Compliance Assessment</strong><span class="who">Maede Rahmanikhalili, Thiago Raulino Dal Pont and Federico Galli</span></span></li>
+          <li class="pause"><span class="time">12:40–13:45</span><span class="t"><strong>Lunch</strong></span></li>
+      </ul>
+      <p class="note">All times are Toulouse local time. Each paper has a 20-minute slot: 15 minutes for the talk, then questions.</p>
+    </div>
+  </section>
+
   <section id="organizers">
     <div class="wrap">
       <div class="sec-head">
-        <span class="eyebrow">&sect;&nbsp;04 &nbsp;Organizing Expertise</span>
+        <span class="eyebrow">&sect;&nbsp;05 &nbsp;Organizing Expertise</span>
         <h2>Computer scientists and legal experts across the workshop scope.</h2>
       </div>
       <div class="strands">
@@ -698,7 +754,7 @@
         </div>
         <div class="inst">
           <span class="ac">DCU</span><span class="full">Dublin City University</span><span class="cty">Ireland</span>
-          <ul class="names"><li>Luis Felipe Álvarez Vega</ul>
+          <ul class="names"><li>Luis Felipe Álvarez Vega</li></ul>
         </div>
         <div class="inst">
           <span class="ac">TCD</span><span class="full">Trinity College Dublin</span><span class="cty">Ireland</span>
@@ -718,11 +774,10 @@
 
   <section class="cta">
     <div class="wrap">
-      <span class="eyebrow">Call for Contributions</span>
+      <span class="eyebrow">Submissions closed</span>
       <h2>Regulatory technology as an instrument of rights.</h2>
-      <p class="prose">We welcome short papers, demos, and position statements from researchers and practitioners across AI, data governance, and law. Submissions are due by <time datetime="2026-11-13T23:59-12:00"><b>13 November 2026, 23:59 AoE</b></time>.</p>
+      <p class="prose">The submission deadline, <time datetime="2026-11-13T23:59-12:00"><b>13 November 2026, 23:59 AoE</b></time>, has passed. Thank you to everyone who submitted &mdash; see you in the next iteration of RT4RJ!</p>
       <div class="btnrow">
-        <a class="btn primary" href="https://easychair.org/conferences/?conf=rt4rj" target="_blank" rel="noopener">Submit your Paper</a>
         <a class="btn ghost" href="#areas">Browse the areas</a>
       </div>
     </div>
@@ -731,7 +786,7 @@
 
 <footer>
   <div class="wrap">
-    <span>Proposed for JURIX 2026 &middot; 39th Int. Conference on Legal Knowledge and Information Systems</span>
+    <span>Co-located with JURIX 2026 &middot; 39th Int. Conference on Legal Knowledge and Information Systems</span>
     <span class="fm">RT<span class="four">4</span>RJ</span>
   </div>
 </footer>
